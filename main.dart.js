@@ -94283,7 +94283,7 @@ r=A.c([A.kU(m,m,m,B.HY,m,m,n.gaiK(),m,m,m,"\uae30\ub85d \uc800\uc7a5"),A.kU(m,m,
 q=A.aE6(0,A.C1(!0,A.Md(new A.atz(n)),B.aJ,!0))
 p=A.Q(a).ax
 o=p.rx
-return A.aE5(!1,A.aEA(new A.xF(B.a9R,r,new A.V3(m,m,1/0,56),m),A.lA(B.bW,A.c([q,A.Be(3,A.cZ("\xa9 2027 Schola Eremitae All rights reserved.",m,m,m,A.hp(m,m,o==null?p.k3:o,m,m,m,m,m,m,m,m,11,m,m,m,m,1.2,!0,m,m,m,m,m,m,m,m),m,m),m,m,8,m,m,m)],s),B.Z,B.cR,m)),new A.atA(a),t.K)},
+return A.aE5(!1,A.aEA(new A.xF(B.a9R,r,new A.V3(m,m,1/0,56),m),A.lA(B.bW,A.c([q,A.Be(3,A.cZ("\xa9 2027 Schola Eremitae All rights reserved.",m,m,m,A.hp(m,m,o==null?p.k3:o,m,m,m,m,m,m,m,m,16,m,m,m,m,1.2,!0,m,m,m,m,m,m,m,m),m,m),m,m,8,m,m,m)],s),B.Z,B.cR,m)),new A.atA(a),t.K)},
 a7m(){var s=this,r=null,q=s.ahR(),p=s.a8R(),o=t.p,n=A.c([A.fw(A.pO(B.HV,B.a9O,new A.asp(s))),B.fH,A.fw(A.pO(B.HW,B.aa0,new A.asq(s)))],o),m=s.y
 if((m==null?r:m.f)===!1)n.push(A.kU(r,r,r,B.lD,r,r,s.gOV(),r,r,r,"\ub371 \uc0ad\uc81c"))
 n=A.hj(n,B.ao,B.ad,B.bp,0)
