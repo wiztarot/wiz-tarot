@@ -1,11 +1,11 @@
 {
-    "name": "Wiz Tarot",
-    "short_name": "Wiz Tarot",
+    "name": "Wiz Oracle",
+    "short_name": "Wiz Oracle",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#17121d",
     "theme_color": "#17121d",
-    "description": "Wiz Tarot",
+    "description": "Wiz Oracle",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
