@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.82337185.bin",
-      "hash": "82337185",
-      "size": 17046,
+      "url": "assets/AssetManifest.bin.ba9600b0.json",
+      "hash": "ba9600b0",
+      "size": 25450,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.02bc77df.json",
-      "hash": "02bc77df",
-      "size": 22730,
+      "url": "assets/AssetManifest.dd64190d.bin",
+      "hash": "dd64190d",
+      "size": 19086,
       "urlHashed": true
     },
     {
@@ -1130,6 +1130,162 @@
       "urlHashed": true
     },
     {
+      "url": "assets/assets/decks/rune/Algiz.7b0d72d1.jpg",
+      "hash": "7b0d72d1",
+      "size": 278514,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Ansuz.fd360ee1.jpg",
+      "hash": "fd360ee1",
+      "size": 282789,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Berkana.2ce20044.jpg",
+      "hash": "2ce20044",
+      "size": 285188,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Blank.6ff3463c.jpg",
+      "hash": "6ff3463c",
+      "size": 251047,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Dagaz.e97cd139.jpg",
+      "hash": "e97cd139",
+      "size": 286504,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Ehwaz.50fc854d.jpg",
+      "hash": "50fc854d",
+      "size": 286485,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Eihwaz.7a744046.jpg",
+      "hash": "7a744046",
+      "size": 281211,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Fehu.cd42cc9a.jpg",
+      "hash": "cd42cc9a",
+      "size": 277690,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Gebo.fd5b978d.jpg",
+      "hash": "fd5b978d",
+      "size": 287694,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Hagalaz.d02fe97f.jpg",
+      "hash": "d02fe97f",
+      "size": 284024,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Inguz.04ecb89c.jpg",
+      "hash": "04ecb89c",
+      "size": 285632,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Isa.a27f71bb.jpg",
+      "hash": "a27f71bb",
+      "size": 268156,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Jera.7f84a3e6.jpg",
+      "hash": "7f84a3e6",
+      "size": 285431,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Kano.8beaf24e.jpg",
+      "hash": "8beaf24e",
+      "size": 276670,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Laguz.634eb10e.jpg",
+      "hash": "634eb10e",
+      "size": 273807,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Mannaz.2b13b860.jpg",
+      "hash": "2b13b860",
+      "size": 285829,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Nauthiz.12bfca8f.jpg",
+      "hash": "12bfca8f",
+      "size": 278581,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Othila.bb3acb4c.jpg",
+      "hash": "bb3acb4c",
+      "size": 290023,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Perth.68e88d99.jpg",
+      "hash": "68e88d99",
+      "size": 281807,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Raido.7f7cb749.jpg",
+      "hash": "7f7cb749",
+      "size": 281786,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Sowelu.a274537e.jpg",
+      "hash": "a274537e",
+      "size": 278963,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Teiwaz.c61baebd.jpg",
+      "hash": "c61baebd",
+      "size": 280051,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Thurisaz.f7deb4ba.jpg",
+      "hash": "f7deb4ba",
+      "size": 279207,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Uruz.720eb979.jpg",
+      "hash": "720eb979",
+      "size": 277128,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/Wunjo.3b4790f0.jpg",
+      "hash": "3b4790f0",
+      "size": 276055,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rune/back.2139116b.jpg",
+      "hash": "2139116b",
+      "size": 243537,
+      "urlHashed": true
+    },
+    {
       "url": "assets/fonts/MaterialIcons-Regular.6d0c80c3.otf",
       "hash": "6d0c80c3",
       "size": 2628,
@@ -1173,7 +1329,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "dd3f19a0",
+      "hash": "af28a91c",
       "size": 14578,
       "urlHashed": false
     },
@@ -1208,9 +1364,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.3acda474.js",
-      "hash": "3acda474",
-      "size": 2912688,
+      "url": "main.dart.d183a6ef.js",
+      "hash": "d183a6ef",
+      "size": 2912762,
       "urlHashed": true
     },
     {
@@ -1221,7 +1377,7 @@
     },
     {
       "url": "version.json",
-      "hash": "5b7ba7f3",
+      "hash": "9102d91e",
       "size": 88,
       "urlHashed": false
     }
