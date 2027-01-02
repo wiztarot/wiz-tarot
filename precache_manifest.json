@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.b845afce.bin",
+      "hash": "b845afce",
+      "size": 7212,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.e023b8c4.json",
+      "hash": "e023b8c4",
+      "size": 9618,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.1bd02826.json",
+      "hash": "1bd02826",
+      "size": 226,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.212d8930",
+      "hash": "212d8930",
+      "size": 1387424,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/back.c96f0b8f.jpg",
+      "hash": "c96f0b8f",
+      "size": 157145,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/carpet.494f7139.jpeg",
+      "hash": "494f7139",
+      "size": 379045,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/data/spreads.64a5bfc8.json",
+      "hash": "64a5bfc8",
+      "size": 2629,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/0.f0b385c8.jpg",
+      "hash": "f0b385c8",
+      "size": 229513,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/1.930818c7.jpg",
+      "hash": "930818c7",
+      "size": 226829,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/10.ce42756b.jpg",
+      "hash": "ce42756b",
+      "size": 260668,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/10c.1b6dcc26.jpg",
+      "hash": "1b6dcc26",
+      "size": 259791,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/10p.78fbe0b8.jpg",
+      "hash": "78fbe0b8",
+      "size": 275149,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/10s.c8b240ad.jpg",
+      "hash": "c8b240ad",
+      "size": 205919,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/10w.aa4e58d2.jpg",
+      "hash": "aa4e58d2",
+      "size": 223410,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/11.cfc4a526.jpg",
+      "hash": "cfc4a526",
+      "size": 254535,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/12.074df454.jpg",
+      "hash": "074df454",
+      "size": 254109,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/13.6bf6b233.jpg",
+      "hash": "6bf6b233",
+      "size": 267866,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/14.7c2737de.jpg",
+      "hash": "7c2737de",
+      "size": 278760,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/15.88a9a471.jpg",
+      "hash": "88a9a471",
+      "size": 226399,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/16.efbd1150.jpg",
+      "hash": "efbd1150",
+      "size": 222039,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/17.963e498a.jpg",
+      "hash": "963e498a",
+      "size": 234753,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/18.fafd7e81.jpg",
+      "hash": "fafd7e81",
+      "size": 239255,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/19.f7780ccd.jpg",
+      "hash": "f7780ccd",
+      "size": 268763,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/2.9d6ac42f.jpg",
+      "hash": "9d6ac42f",
+      "size": 251576,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/20.55c3d6d2.jpg",
+      "hash": "55c3d6d2",
+      "size": 269185,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/21.4c9a4718.jpg",
+      "hash": "4c9a4718",
+      "size": 263334,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/2c.436e3865.jpg",
+      "hash": "436e3865",
+      "size": 249521,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/2p.0e0c78b1.jpg",
+      "hash": "0e0c78b1",
+      "size": 242122,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/2s.966733df.jpg",
+      "hash": "966733df",
+      "size": 216497,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/2w.fe3ed458.jpg",
+      "hash": "fe3ed458",
+      "size": 233266,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/3.0ae8c4e6.jpg",
+      "hash": "0ae8c4e6",
+      "size": 271081,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/3c.ef8a8656.jpg",
+      "hash": "ef8a8656",
+      "size": 248530,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/3p.c107a079.jpg",
+      "hash": "c107a079",
+      "size": 258572,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/3s.64258032.jpg",
+      "hash": "64258032",
+      "size": 201453,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/3w.1ddfa90e.jpg",
+      "hash": "1ddfa90e",
+      "size": 249808,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/4.65ef564e.jpg",
+      "hash": "65ef564e",
+      "size": 260811,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/4c.59362937.jpg",
+      "hash": "59362937",
+      "size": 221696,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/4p.6a46d98c.jpg",
+      "hash": "6a46d98c",
+      "size": 221374,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/4s.482c230e.jpg",
+      "hash": "482c230e",
+      "size": 236708,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/4w.db792649.jpg",
+      "hash": "db792649",
+      "size": 221813,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/5.8d9559b4.jpg",
+      "hash": "8d9559b4",
+      "size": 260170,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/5c.757c360f.jpg",
+      "hash": "757c360f",
+      "size": 181288,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/5p.6f9dbe46.jpg",
+      "hash": "6f9dbe46",
+      "size": 272421,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/5s.b0c75695.jpg",
+      "hash": "b0c75695",
+      "size": 244929,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/5w.d4adab8f.jpg",
+      "hash": "d4adab8f",
+      "size": 230796,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/6.936204d2.jpg",
+      "hash": "936204d2",
+      "size": 278548,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/6c.1405b9a8.jpg",
+      "hash": "1405b9a8",
+      "size": 275886,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/6p.c1a2fa1b.jpg",
+      "hash": "c1a2fa1b",
+      "size": 239259,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/6s.befa19c0.jpg",
+      "hash": "befa19c0",
+      "size": 252135,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/6w.e1498276.jpg",
+      "hash": "e1498276",
+      "size": 242524,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/7.5d848470.jpg",
+      "hash": "5d848470",
+      "size": 249040,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/7c.e4741882.jpg",
+      "hash": "e4741882",
+      "size": 231473,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/7p.88717724.jpg",
+      "hash": "88717724",
+      "size": 260165,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/7s.c00c3b13.jpg",
+      "hash": "c00c3b13",
+      "size": 215170,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/7w.ba07a60e.jpg",
+      "hash": "ba07a60e",
+      "size": 204935,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/8.54af5223.jpg",
+      "hash": "54af5223",
+      "size": 218342,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/8c.dff1230a.jpg",
+      "hash": "dff1230a",
+      "size": 223876,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/8p.bbdb84a8.jpg",
+      "hash": "bbdb84a8",
+      "size": 241369,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/8s.2f3ab698.jpg",
+      "hash": "2f3ab698",
+      "size": 248142,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/8w.c1e3b253.jpg",
+      "hash": "c1e3b253",
+      "size": 205218,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/9.c898e924.jpg",
+      "hash": "c898e924",
+      "size": 195268,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/9c.5de9c3d0.jpg",
+      "hash": "5de9c3d0",
+      "size": 237137,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/9p.cd917b78.jpg",
+      "hash": "cd917b78",
+      "size": 240738,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/9s.82221398.jpg",
+      "hash": "82221398",
+      "size": 221463,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/9w.112de5df.jpg",
+      "hash": "112de5df",
+      "size": 244394,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/ac.a2bd1be5.jpg",
+      "hash": "a2bd1be5",
+      "size": 259774,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/ap.f89f55d9.jpg",
+      "hash": "f89f55d9",
+      "size": 243772,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/as.d8f7798a.jpg",
+      "hash": "d8f7798a",
+      "size": 239999,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/aw.b223d5ec.jpg",
+      "hash": "b223d5ec",
+      "size": 239610,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/back.c96f0b8f.jpg",
+      "hash": "c96f0b8f",
+      "size": 157145,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/kc.89a2b371.jpg",
+      "hash": "89a2b371",
+      "size": 254341,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/kp.88c52b73.jpg",
+      "hash": "88c52b73",
+      "size": 244635,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/ks.a6fe3048.jpg",
+      "hash": "a6fe3048",
+      "size": 258197,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/kw.02abb637.jpg",
+      "hash": "02abb637",
+      "size": 277365,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/nc.f9fff2dc.jpg",
+      "hash": "f9fff2dc",
+      "size": 253672,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/np.7996e8a5.jpg",
+      "hash": "7996e8a5",
+      "size": 196332,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/ns.390b6acc.jpg",
+      "hash": "390b6acc",
+      "size": 247334,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/nw.205cecd5.jpg",
+      "hash": "205cecd5",
+      "size": 269012,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/pc.4b199b86.jpg",
+      "hash": "4b199b86",
+      "size": 256686,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/pp.3d91eb8b.jpg",
+      "hash": "3d91eb8b",
+      "size": 208270,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/ps.b402e261.jpg",
+      "hash": "b402e261",
+      "size": 243367,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/pw.e443a277.jpg",
+      "hash": "e443a277",
+      "size": 257916,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/qc.f824d706.jpg",
+      "hash": "f824d706",
+      "size": 247859,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/qp.14f34f47.jpg",
+      "hash": "14f34f47",
+      "size": 279427,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/qs.9370dad2.jpg",
+      "hash": "9370dad2",
+      "size": 230193,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/decks/rider_waite/qw.4ac3abf7.jpg",
+      "hash": "4ac3abf7",
+      "size": 269913,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.19228670.otf",
+      "hash": "19228670",
+      "size": 3172,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/cupertino_icons/assets/CupertinoIcons.9d8d1c5e.ttf",
+      "hash": "9d8d1c5e",
+      "size": 844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "7ab2525f",
+      "size": 917,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "5701d824",
+      "size": 14579,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "3dce9907",
+      "size": 5292,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "baccb205",
+      "size": 8252,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "d2c842e2",
+      "size": 5594,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "6aee06cd",
+      "size": 20998,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "e6d409f7",
+      "size": 2299,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.717c7b6d.js",
+      "hash": "717c7b6d",
+      "size": 2910740,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "189511b6",
+      "size": 900,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "16bcbf0e",
+      "size": 88,
+      "urlHashed": false
+    }
+  ]
+}
