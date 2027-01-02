@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bin.ba9600b0.json",
-      "hash": "ba9600b0",
-      "size": 25450,
+      "url": "assets/AssetManifest.55c1ac32.bin",
+      "hash": "55c1ac32",
+      "size": 19162,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.dd64190d.bin",
-      "hash": "dd64190d",
-      "size": 19086,
+      "url": "assets/AssetManifest.bin.d25232eb.json",
+      "hash": "d25232eb",
+      "size": 25554,
       "urlHashed": true
     },
     {
@@ -1286,6 +1286,12 @@
       "urlHashed": true
     },
     {
+      "url": "assets/assets/wiz_oracle_logo.3a679453.png",
+      "hash": "3a679453",
+      "size": 226464,
+      "urlHashed": true
+    },
+    {
       "url": "assets/fonts/MaterialIcons-Regular.a05b14a0.otf",
       "hash": "a05b14a0",
       "size": 2740,
@@ -1329,8 +1335,8 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "149aed5c",
-      "size": 14579,
+      "hash": "ce662041",
+      "size": 14578,
       "urlHashed": false
     },
     {
@@ -1364,9 +1370,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.6113e41b.js",
-      "hash": "6113e41b",
-      "size": 2913631,
+      "url": "main.dart.dced006d.js",
+      "hash": "dced006d",
+      "size": 2913768,
       "urlHashed": true
     },
     {
@@ -1377,7 +1383,7 @@
     },
     {
       "url": "version.json",
-      "hash": "ee6f8b6d",
+      "hash": "51b60d2c",
       "size": 89,
       "urlHashed": false
     }
