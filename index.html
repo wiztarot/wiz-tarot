@@ -101,6 +101,8 @@
     (function () {
       var splash = document.getElementById('splash');
       var removed = false;
+      var minDelayPassed = false;
+      var firstFrameReady = false;
       function hideSplash() {
         if (removed || !splash) return;
         removed = true;
@@ -109,7 +111,17 @@
           if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
         }, 400);
       }
-      window.addEventListener('flutter-first-frame', hideSplash);
+      function tryHide() {
+        if (minDelayPassed && firstFrameReady) hideSplash();
+      }
+      setTimeout(function () {
+        minDelayPassed = true;
+        tryHide();
+      }, 1000);
+      window.addEventListener('flutter-first-frame', function () {
+        firstFrameReady = true;
+        tryHide();
+      });
       // Safety net so the splash never stays up if the event is missed.
       setTimeout(hideSplash, 15000);
     })();
