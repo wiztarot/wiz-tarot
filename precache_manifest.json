@@ -2,14 +2,14 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.55c1ac32.bin",
-      "hash": "55c1ac32",
+      "url": "assets/AssetManifest.5dcd02cd.bin",
+      "hash": "5dcd02cd",
       "size": 19162,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.d25232eb.json",
-      "hash": "d25232eb",
+      "url": "assets/AssetManifest.bin.92f20140.json",
+      "hash": "92f20140",
       "size": 25554,
       "urlHashed": true
     },
@@ -38,9 +38,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/data/spreads.64a5bfc8.json",
-      "hash": "64a5bfc8",
-      "size": 2629,
+      "url": "assets/assets/data/spreads.7a0df230.json",
+      "hash": "7a0df230",
+      "size": 1552,
       "urlHashed": true
     },
     {
@@ -1335,8 +1335,8 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "4fdcf4fb",
-      "size": 14579,
+      "hash": "1d526c48",
+      "size": 14578,
       "urlHashed": false
     },
     {
@@ -1370,9 +1370,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.6e4ad7bf.js",
-      "hash": "6e4ad7bf",
-      "size": 2955012,
+      "url": "main.dart.132f7909.js",
+      "hash": "132f7909",
+      "size": 2956659,
       "urlHashed": true
     },
     {
@@ -1389,7 +1389,7 @@
     },
     {
       "url": "version.json",
-      "hash": "1c0c1d45",
+      "hash": "b910621a",
       "size": 89,
       "urlHashed": false
     }
