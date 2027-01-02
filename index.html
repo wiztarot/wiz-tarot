@@ -47,8 +47,48 @@
 
   <title>Wiz Oracle</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    #splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #17121d;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      transition: opacity 0.35s ease;
+    }
+    #splash.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #splash img {
+      width: min(260px, 68vw);
+      height: auto;
+      display: block;
+    }
+    #splash .splash-spinner {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid rgba(236, 155, 201, 0.22);
+      border-top-color: #EC9BC9;
+      animation: splash-spin 0.9s linear infinite;
+    }
+    @keyframes splash-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
 </head>
 <body>
+  <div id="splash" role="status" aria-label="불러오는 중">
+    <img src="splash-logo.png" alt="Wiz Oracle">
+    <div class="splash-spinner"></div>
+  </div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
@@ -57,6 +97,23 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      var removed = false;
+      function hideSplash() {
+        if (removed || !splash) return;
+        removed = true;
+        splash.classList.add('hidden');
+        setTimeout(function () {
+          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 400);
+      }
+      window.addEventListener('flutter-first-frame', hideSplash);
+      // Safety net so the splash never stays up if the event is missed.
+      setTimeout(hideSplash, 15000);
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

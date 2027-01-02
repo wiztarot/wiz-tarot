@@ -14,8 +14,8 @@
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.bf00f2c4.json",
-      "hash": "bf00f2c4",
+      "url": "assets/FontManifest.b6311ad7.json",
+      "hash": "b6311ad7",
       "size": 226,
       "urlHashed": true
     },
@@ -1292,9 +1292,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.a05b14a0.otf",
-      "hash": "a05b14a0",
-      "size": 2740,
+      "url": "assets/fonts/MaterialIcons-Regular.82e3d9fe.otf",
+      "hash": "82e3d9fe",
+      "size": 2948,
       "urlHashed": true
     },
     {
@@ -1323,8 +1323,8 @@
     },
     {
       "url": "favicon.png",
-      "hash": "7ab2525f",
-      "size": 917,
+      "hash": "335f53d5",
+      "size": 3942,
       "urlHashed": false
     },
     {
@@ -1335,44 +1335,44 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "ce662041",
+      "hash": "a421f701",
       "size": 14578,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-192.png",
-      "hash": "3dce9907",
-      "size": 5292,
+      "hash": "86ce1da2",
+      "size": 18289,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-512.png",
-      "hash": "baccb205",
-      "size": 8252,
+      "hash": "22932153",
+      "size": 92876,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-192.png",
-      "hash": "d2c842e2",
-      "size": 5594,
+      "hash": "a3d26272",
+      "size": 12581,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-512.png",
-      "hash": "6aee06cd",
-      "size": 20998,
+      "hash": "b496f291",
+      "size": 63480,
       "urlHashed": false
     },
     {
       "url": "index.html",
-      "hash": "986b1878",
-      "size": 2301,
+      "hash": "3b85b744",
+      "size": 3832,
       "urlHashed": false
     },
     {
-      "url": "main.dart.dced006d.js",
-      "hash": "dced006d",
-      "size": 2913768,
+      "url": "main.dart.fb58baff.js",
+      "hash": "fb58baff",
+      "size": 2924397,
       "urlHashed": true
     },
     {
@@ -1382,8 +1382,14 @@
       "urlHashed": false
     },
     {
+      "url": "splash-logo.png",
+      "hash": "6c3fdaca",
+      "size": 235229,
+      "urlHashed": false
+    },
+    {
       "url": "version.json",
-      "hash": "51b60d2c",
+      "hash": "3be64828",
       "size": 89,
       "urlHashed": false
     }
